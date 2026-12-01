@@ -365,6 +365,18 @@
   },
   {
     "type": "CONCERT",
+    "title": "Missing Voices concert with Noa Eyl (violin) and Leah Plave (cello)",
+    "date": "2027-01-24T16:00:00",
+    "location": "Synagogue, Delft (The Netherlands)"
+  },
+  {
+    "type": "CONCERT",
+    "title": "Missing Voices concert with Noa Eyl (violin) and Leah Plave (cello)",
+    "date": "2027-01-27T20:00:00",
+    "location": "Splendor, Amsterdam (The Netherlands)"
+  },
+  {
+    "type": "CONCERT",
     "title": "Missing Voices / Opus 16 - Concert with Lily Arbisser (soprano)",
     "date": "2027-04-03T20:00:00",
     "location": "The Scots Kirk, Paris"
